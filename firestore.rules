@@ -5,7 +5,7 @@ service cloud.firestore {
     // Reemplazá PEGAR_TU_UID por el UID de tu usuario admin
     // (Firebase > Authentication > Users > columna "UID de usuario")
     function esAdmin() {
-      return request.auth != null && request.auth.uid == "PEGAR_TU_UID";
+      return request.auth != null && request.auth.uid == "t38TW7PNh6Nk5ULYMqM4Tr3qutr1";
     }
 
     // Salones: cualquiera puede verlos, solo el admin puede editarlos
