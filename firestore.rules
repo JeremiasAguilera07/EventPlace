@@ -1,20 +1,13 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-
-    // Reemplazá PEGAR_TU_UID por el UID de tu usuario admin
-    // (Firebase > Authentication > Users > columna "UID de usuario")
     function esAdmin() {
       return request.auth != null && request.auth.uid == "mpTRPozbEHSMVsIJePvCyncVc952";
     }
-
-    // Salones: cualquiera puede verlos, solo el admin puede editarlos
     match /salones/{id} {
       allow read: if true;
       allow write: if esAdmin();
     }
-
-    // Fotos de los carruseles
     match /fotos/{id} {
       allow read: if true;
       allow write: if esAdmin();
