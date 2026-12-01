@@ -2,7 +2,7 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function esAdmin() {
-      return request.auth != null && request.auth.uid == "6GZXDrMr64b6rCiLodsREsav6g42";
+      return request.auth != null && request.auth.uid == "t38TW7PNh6Nk5ULYMqM4Tr3qutr1";
     }
     match /salones/{id} {
       allow read: if true;
